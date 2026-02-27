@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Regita</title>
+    <style>
+        /* 1. SELEKTOR UNIVERSAL: Menghilangkan margin bawaan & set font */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* 2. SELEKTOR ELEMEN: Warna dasar body */
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 3. PENGELOMPOKAN SELEKTOR: Menengahkan semua judul */
+        h1, h2, h3 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        /* 4. SELEKTOR ID: Bagian Header (Kepala) */
+        #header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 60px 20px;
+            text-align: center; /* Membuat teks nama di tengah */
+        }
+
+        /* Selektor Kelas: Tagline di bawah nama */
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            font-style: italic;
+        }
+
+        /* Selektor Kelas: Navbar Navigasi */
+        .navbar {
+            background-color: #34495e;
+            padding: 15px;
+            text-align: center; /* Membuat menu di tengah */
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #3498db;
+        }
+
+        /* KONTEN UTAMA: Dibuat di tengah (Centralized) */
+        .container {
+            max-width: 800px;
+            margin: 20px auto; /* Margin auto kiri-kanan membuat konten di tengah */
+            padding: 0 20px;
+        }
+
+        /* Selektor Kelas: Box setiap section */
+        .section {
+            background: white;
+            margin-bottom: 25px;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center; /* Semua isi section (gambar & teks) jadi tengah */
+        }
+
+        /* Styling Gambar Profil */
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 5px solid #ecf0f1;
+        }
+
+        /* Selektor Kelas: Skill List */
+        .skill-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center; /* List skill di tengah */
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .skill-item {
+            background-color: #3498db;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 14px;
+        }
+
+        /* Selektor Kelas: Project Card */
+        .project-card {
+            background-color: #f9f9f9;
+            border: 1px solid #eee;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Form Kontak */
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 400px;
+            margin: 20px auto; /* Form berada di tengah */
+        }
+
+        .contact-form input, .contact-form textarea {
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 100%;
+        }
+
+        .contact-form button {
+            background-color: #2c3e50;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Selektor ID: Footer */
+        #footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <h1>Regita</h1>
+        <p class="tagline">Mahasiswa SI | Web Learner | Regita</p>
+    </header>
+
+    <nav class="navbar">
+        <a href="#header">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portofolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="about" class="section">
+            <h2>Tentang Saya</h2>
+            <img src="assets/img/INI.jpeg"
+            alt="Foto Saya"
+            style="
+                width:200px;
+                height:200px;    
+                object-fit:cover;
+                object-position:center 100%;
+                border-radius:70%;
+                display:block;
+                margin:40px auto;
+                transform:scale(1.1);
+            ">
+
+
+            <p>
+                Perkenalkan saya Regita Ramadhani, saya adalah mahasiswi Universitas Hasyim Asy'ari yang sedang belajar pemrograman web 
+                dan ingin terus mengembangkan kemampuan di bidang teknologi, khususnya dalam pembuatan website yang sederhana namun bermanfaat.
+                Tertarik pada HTML, CSS, JSS, dan pengembangan aplikasi sederhana untuk mempermudah pekerjaan sehari-hari.
+                Melalui proses belajar ini, saya ingin terus meningkatkan keterampilan, menambah pengalaman, 
+                dan mampu menciptakan solusi digital yang praktis, efisien, serta memiliki nilai guna di lingkungan sekitar.
+            </p>
+        </section>
+
+        <section id="skills" class="section">
+            <h2>Keahlian</h2>
+            <ul class="skill-list">
+                <li class="skill-item">HTML & CSS</li>
+                <li class="skill-item">Python</li>
+                <li class="skill-item">Tkinter</li>
+                <li class="skill-item">Basic UI Design</li>
+                <li class="skill-item">Public Speaking</li>
+            </ul>
+        </section>
+
+        <section id="portfolio" class="section">
+            <h2>Portofolio</h2>
+            
+            <div class="project-card">
+                <h3>Project SIAKAD</h3>
+                <p>Aplikasi SIAKAD sederhana menggunakan Python dan Library Tkinter.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Fit Time Sehat</h3>
+                <p>Aplikasi pelacak olahraga ringan dengan sistem reward stiker unik.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Website Portfolio</h3>
+                <p>Membangun website personal menggunakan HTML dan CSS murni.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Kontak</h2>
+            <p>Email: regitaramadhani@mhs.unhasy.ac.id | Instagram: @rgitanv</p>
+            
+            <form class="contact-form">
+                <input type="text" placeholder="Nama Lengkap">
+                <input type="email" placeholder="Alamat Email">
+                <textarea placeholder="Pesan Anda" rows="4"></textarea>
+                <button type="button">Kirim Pesan</button>
+            </form>
+        </section>
+
+    </div>
+
+    <footer id="footer">
+        <p>&copy; 2026regita. Hak Cipta Dilindungi.</p>
+    </footer>
+
+    <script>
+        //FUNGSI JSS DISINI, MENAMPILKAN SLIDE ANIMASI 
+        const sections = document.querySelectorAll('.section');
+        sections.forEach(section => {
+            section.style.opacity = "0";
+            section.style.transform = "translateY(80px)";
+            section.style.transition = "all 1s ease";
+        });
+        function revealOnScroll() {
+            const trigger = window.innerHeight / 1.3;
+            sections.forEach(section => {
+                const top = section.getBoundingClientRect().top;
+                if (top < trigger) {
+                    section.style.opacity = "1";
+                    section.style.transform = "translateY(0)";
+                }
+            });
+        }
+        window.addEventListener("scroll", revealOnScroll);
+        revealOnScroll();
+    </script>
+</body>
+</html>
